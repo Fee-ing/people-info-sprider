@@ -1,0 +1,44 @@
+.app {
+  width: 1024px;
+  margin: 0 auto;
+  min-height: 100%;
+  padding: 20px;
+  transition: all 0.3s ease-in-out;
+  &.no-uploaded {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    .upload-wrapper .upload-dragger {
+      max-width: 60%;
+    }
+  }
+
+  .upload-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+
+    .upload-dragger {
+      flex: 1;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .upload-options {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      margin-left: 20px;
+    }
+  }
+
+  .progress-wrapper {
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+}
